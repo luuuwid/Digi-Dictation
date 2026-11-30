@@ -93,7 +93,7 @@ function render(){const f={home,about,hub,g1:()=>game(1),g2:()=>game(2),g3:()=>g
 function home(){return `<section class="hero"><div class="logos"><img src="${LOGO.pit}" alt="PIT"><img class="w" src="${LOGO.cte}" alt="CTE"><img src="${LOGO.lhs}" alt="LHS"></div>
 <h1>Digi-Dictation</h1><div class="sub">Isang Audio-Visual na mga Gawain sa pagbabaybay ng mga salitang hiram</div>
 <div class="wave">${Array.from({length:19},(_,i)=>`<i style="animation-delay:${(i%7)*.12}s"></i>`).join("")}</div>
-<div class="tag">Pakinggan, Pagmasdan, Baybayin!</div>
+<div class="tag">PAGBAYBAY AT SALITANG HIRAM</div>
 <p>Maligayang pagdating sa Digi-Dictation! Handa ka na bang hasain ang iyong kakayahan sa wastong pagbabaybay ng mga salitang hiram sa Ingles?</p>
 ${acct?`<p style="font-weight:800;font-size:19px">Kumusta, ${esc(acct.name)}! 👋</p><button class="btn y" style="font-size:20px" onclick="go('about')">Alamin ang Digi-Dictation ▶</button> ${acct.mode==="local"?`<button class="btn o" style="color:#FFF5E1" onclick="logout()">Mag-logout</button>`:""}`
 :`<div style="max-width:340px;margin:10px auto;text-align:left"><b>👤 Account ng Mag-aaral</b><input id="an" placeholder="Buong pangalan" style="margin:8px 0"><input id="as" placeholder="Seksyon (hal. Grade 9 - A)" style="margin-bottom:8px">${dbm()?"":`<input id="ap" type="password" placeholder="PIN (min. 4 na karakter)" style="margin-bottom:8px">`}<button class="btn y" style="width:100%;font-size:18px" onclick="signup()">${dbm()?"Gumawa ng Account ▶":"Mag-login / Gumawa ng Account ▶"}</button><p class="note" style="color:#DAC8A3">${dbm()?"Nakakonekta ka sa iyong claude.ai account.":"Bago? Ilagay ang pangalan at gumawa ng PIN. Nakapag-account na? Ilagay ang parehong pangalan at PIN."}</p></div>`}
